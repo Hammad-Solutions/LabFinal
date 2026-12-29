@@ -1,0 +1,13 @@
+postman request POST http://127.0.0.1:5000/quotes \
+>   -H "X-API-Key: demo123" \
+>   -H "Content-Type: application/json" \
+>   -d '{"kind": "express", "quantity": 2}'
+
+→ POST http://127.0.0.1:5000/quotes
+  201 CREATED ★ 23ms time ★ 34B↑ 42B↓ size ★ 10↑ 5↓ headers ★ 0 cookies
+  ┌ ↑ json ★ 34B
+  │ {"kind": "express", "quantity": 2}
+  └
+  ┌ ↓ application/json ★ json ★ json ★ utf8 ★ 42B
+  │ {"fee":400,"kind":"express","quantity":2}
+  └

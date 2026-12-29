@@ -1,0 +1,10 @@
+python -m unittest discover -v
+test_express (test_fee.TestFee.test_express) ... ok
+test_standard (test_fee.TestFee.test_standard) ... ok
+test_unknown_type (test_fee.TestFee.test_unknown_type) ... ok
+test_zero_quantity (test_fee.TestFee.test_zero_quantity) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK

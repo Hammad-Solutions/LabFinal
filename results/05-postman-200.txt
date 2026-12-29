@@ -1,0 +1,7 @@
+postman request GET http://127.0.0.1:5000/quotes
+
+→ GET http://127.0.0.1:5000/quotes
+  200 OK ★ 19ms time ★ 0B↑ 44B↓ size ★ 7↑ 5↓ headers ★ 0 cookies
+  ┌ ↓ application/json ★ json ★ json ★ utf8 ★ 44B
+  │ [{"fee":400,"kind":"express","quantity":2}]
+  └

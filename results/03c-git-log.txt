@@ -1,0 +1,11 @@
+git branch --merged
+  feature/readme
+* main
+git log --oneline --graph --all
+*   b033db8 (HEAD -> main) Merge README
+|\  
+| * 631372f (feature/readme) Explain the fee function in the README
+|/  
+* 201678f Add delivery rates and four fee tests
+git status -sb
+## main

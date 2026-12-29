@@ -1,0 +1,12 @@
+postman request POST http://127.0.0.1:5000/quotes \
+>   -H "Content-Type: application/json" \
+>   -d '{"kind": "express", "quantity": 2}'
+
+→ POST http://127.0.0.1:5000/quotes
+  401 UNAUTHORIZED ★ 13ms time ★ 34B↑ 42B↓ size ★ 9↑ 5↓ headers ★ 0 cookies
+  ┌ ↑ json ★ 34B
+  │ {"kind": "express", "quantity": 2}
+  └
+  ┌ ↓ application/json ★ json ★ json ★ utf8 ★ 42B
+  │ {"error":"Missing or incorrect API key."}
+  └

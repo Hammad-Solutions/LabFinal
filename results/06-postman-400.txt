@@ -1,0 +1,13 @@
+postman request POST http://127.0.0.1:5000/quotes \
+>   -H "X-API-Key: demo123" \
+>   -H "Content-Type: application/json" \
+>   -d '{"kind": "standard", "quantity": 0}'
+
+→ POST http://127.0.0.1:5000/quotes
+  400 BAD REQUEST ★ 14ms time ★ 35B↑ 49B↓ size ★ 10↑ 5↓ headers ★ 0 cookies
+  ┌ ↑ json ★ 35B
+  │ {"kind": "standard", "quantity": 0}
+  └
+  ┌ ↓ application/json ★ json ★ json ★ utf8 ★ 49B
+  │ {"error":"Quantity must be a positive integer."}
+  └

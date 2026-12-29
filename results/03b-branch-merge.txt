@@ -1,0 +1,14 @@
+git switch -c feature/readme
+Switched to a new branch 'feature/readme'
+git add README.md
+git commit -m "Explain the fee function in the README"
+[feature/readme 631372f] Explain the fee function in the README
+ 1 file changed, 33 insertions(+)
+ create mode 100644 README.md
+git switch main
+Switched to branch 'main'
+git merge --no-ff feature/readme -m "Merge README"
+Merge made by the 'ort' strategy.
+ README.md | 33 +++++++++++++++++++++++++++++++++
+ 1 file changed, 33 insertions(+)
+ create mode 100644 README.md

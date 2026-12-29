@@ -1,0 +1,48 @@
+Running your collection...
+postman
+
+Delivery service
+
+Root 01 Create an express quote
+
+  POST http://127.0.0.1:5000/quotes [201 CREATED, 213 B, 13 ms]
+  Pass  HTTP 201
+  Pass  Check the response body
+
+Root 02 View saved quotes
+
+  GET http://127.0.0.1:5000/quotes [200 OK, 210 B, 4 ms]
+  Pass  HTTP 200
+  Pass  Check the response body
+
+Root 03 Send a zero quantity
+
+  POST http://127.0.0.1:5000/quotes [400 BAD REQUEST, 224 B, 3 ms]
+  Pass  HTTP 400
+  Pass  Check the response body
+
+Root 04 Leave out the API key
+
+  POST http://127.0.0.1:5000/quotes [401 UNAUTHORIZED, 218 B, 3 ms]
+  Pass  HTTP 401
+  Pass  Check the response body
+
+-------------------------------------------------------------------
+|                         |          executed |            failed |
+--------------------------+-------------------+--------------------
+|              iterations |                 1 |                 0 |
+--------------------------+-------------------+--------------------
+|                requests |                 4 |                 0 |
+--------------------------+-------------------+--------------------
+|            test-scripts |                 4 |                 0 |
+--------------------------+-------------------+--------------------
+|      prerequest-scripts |                 0 |                 0 |
+--------------------------+-------------------+--------------------
+|              assertions |                 8 |                 0 |
+-------------------------------------------------------------------
+| total run duration: 101 ms                                      |
+-------------------------------------------------------------------
+| total data received: 177 B (approx)                             |
+-------------------------------------------------------------------
+| average response time: 5 ms [min: 3 ms, max: 13 ms, s.d.: 4 ms] |
+-------------------------------------------------------------------

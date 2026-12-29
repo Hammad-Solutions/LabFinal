@@ -1,0 +1,9 @@
+git init -b main
+Initialized empty Git repository in /workspace/Final/delivery/.git/
+git add fee.py test_fee.py .gitignore
+git commit -m "Add delivery rates and four fee tests"
+[main (root-commit) 201678f] Add delivery rates and four fee tests
+ 3 files changed, 45 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 fee.py
+ create mode 100644 test_fee.py
