@@ -1,0 +1,11 @@
+gh repo view --json nameWithOwner,url,visibility | jq .
+{
+  "nameWithOwner": "Hammad-Solutions/LabFinal",
+  "url": "https://github.com/Hammad-Solutions/LabFinal",
+  "visibility": "PUBLIC"
+}
+git branch -r
+  origin/feature/readme
+  origin/main
+git log -1 --oneline origin/main -- fee.py test_fee.py
+201678f Add delivery rates and four fee tests
