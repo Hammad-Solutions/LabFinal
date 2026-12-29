@@ -1,0 +1,156 @@
+{
+  "info": {
+    "name": "Delivery service",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "01 Create an express quote",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "X-API-Key",
+            "value": "demo123",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:5000/quotes",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"kind\": \"express\",\n  \"quantity\": 2\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 201\", function () {",
+              "    pm.response.to.have.status(201);",
+              "});",
+              "pm.test(\"Check the response body\", function () {",
+              "    pm.expect(pm.response.json()).to.deep.equal({\"kind\": \"express\", \"quantity\": 2, \"fee\": 400});",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "02 View saved quotes",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://127.0.0.1:5000/quotes"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "pm.test(\"Check the response body\", function () {",
+              "    pm.expect(pm.response.json()).to.include.deep.members([{\"kind\": \"express\", \"quantity\": 2, \"fee\": 400}]);",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "03 Send a zero quantity",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "X-API-Key",
+            "value": "demo123",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:5000/quotes",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"kind\": \"standard\",\n  \"quantity\": 0\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 400\", function () {",
+              "    pm.response.to.have.status(400);",
+              "});",
+              "pm.test(\"Check the response body\", function () {",
+              "    pm.expect(pm.response.json()).to.deep.equal({\"error\": \"Quantity must be a positive integer.\"});",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "04 Leave out the API key",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:5000/quotes",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"kind\": \"express\",\n  \"quantity\": 2\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 401\", function () {",
+              "    pm.response.to.have.status(401);",
+              "});",
+              "pm.test(\"Check the response body\", function () {",
+              "    pm.expect(pm.response.json()).to.deep.equal({\"error\": \"Missing or incorrect API key.\"});",
+              "});"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

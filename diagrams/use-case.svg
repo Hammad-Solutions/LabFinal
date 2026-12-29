@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390">
+<rect width="1000" height="390" fill="none"/>
+<g stroke="black" stroke-width="3" fill="none">
+<rect x="320" y="14" width="654" height="360" fill="none"/>
+<circle cx="115" cy="123" r="26"/>
+<path d="M115 149v81 M61 175h108 M74 285l41-55 41 55" stroke-width="5" stroke-linecap="round"/>
+<path d="M173 175L452 136 M173 175L452 282"/>
+<g fill="none" stroke="black">
+<ellipse cx="646" cy="131" rx="195" ry="56"/>
+<ellipse cx="646" cy="285" rx="195" ry="56"/>
+</g></g>
+<g font-family="Liberation Sans" font-size="32" fill="black" text-anchor="middle">
+<text x="646" y="54" font-weight="bold" font-size="28">Delivery service</text>
+<text x="115" y="333">Client</text><text x="646" y="142">Request Quote</text><text x="646" y="296">View Quotes</text>
+</g></svg>
