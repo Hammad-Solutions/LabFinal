@@ -31,3 +31,7 @@ The public demo key is for this local exercise only.
 ## Notebook
 
 Upload Delivery_Service.ipynb to Google Colab and run the cells in order in a fresh session. It writes the files, tests the fee and checks the API with the Flask test client.
+
+[Open the notebook in Google Colab](https://colab.research.google.com/github/Hammad-Solutions/LabFinal/blob/main/Delivery_Service.ipynb)
+
+[View the automated test runs](https://github.com/Hammad-Solutions/LabFinal/actions/workflows/tests.yml)
